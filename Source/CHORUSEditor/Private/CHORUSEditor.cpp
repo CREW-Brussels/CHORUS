@@ -17,4 +17,4 @@ void FCHORUSEditorModule::ShutdownModule()
 
 #undef LOCTEXT_NAMESPACE
 	
-IMPLEMENT_MODULE(FCHORUSEditorModule, CHORUS)
+IMPLEMENT_MODULE(FCHORUSEditorModule, CHORUSEditor)

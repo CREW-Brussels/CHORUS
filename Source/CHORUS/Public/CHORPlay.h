@@ -35,18 +35,18 @@ struct CHORUS_API FCHORPlay: public FAnimNode_Base
 
 private:
 	UPROPERTY()
-	AActor *Owner;
+	AActor* Owner = nullptr;
 	
 	UPROPERTY()
 	FChorusPlayHead PlayHead;
 
 	UPROPERTY()
-	UCHORUSSubsystem* ChorusSubSystem;
+	UCHORUSSubsystem* ChorusSubSystem = nullptr;
 
 	static void InterpolatePose(const FChorusFrame& FrameA, const FChorusFrame& FrameB, const float Alpha, FPoseContext& Output);
 	bool ReplayRecording(FPoseContext& Output);
 	void InitializePlayHead();
 
-	double DeltaTime;
-	double CurrentTime;
+	double DeltaTime = 0.0;
+	double CurrentTime = 0.0;
 };

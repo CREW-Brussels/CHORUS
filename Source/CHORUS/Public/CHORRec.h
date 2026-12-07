@@ -33,13 +33,13 @@ private:
 	friend class CHORSubsystem;
 
 	UPROPERTY()
-	AActor* Owner;
+	AActor* Owner = nullptr;
 	
 	UPROPERTY()
-    UCHORUSSubsystem* ChorusSubSystem;
+    UCHORUSSubsystem* ChorusSubSystem = nullptr;
 
-	double CurrentTime;
-	double DeltaTime;
-	double RemainderTime;
-	double FrameDelta;
+	double CurrentTime = 0.0;
+	double DeltaTime = 0.0;
+	double RemainderTime = 0.0;
+	double FrameDelta = 0.0;
 };
